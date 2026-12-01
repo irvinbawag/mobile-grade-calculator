@@ -20,6 +20,18 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "95412ef9-bd72-44c6-8402-ae17cb587c3d"
+      }
+    },
+    "owner": "heyitsdraco",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/95412ef9-bd72-44c6-8402-ae17cb587c3d"
     }
   }
 }
